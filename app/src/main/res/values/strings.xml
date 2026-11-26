@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REVIEW</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_message">ברוכים השבים!</string>
+    <string name="email_hint">כתובת אימייל</string>
+    <string name="password_hint">סיסמה</string>
+    <string name="login_button">התחברות</string>
+    <string name="register_prompt">אין לך חשבון? הירשם עכשיו</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">יצירת חשבון חדש</string>
+    <string name="name_hint">שם משתמש</string>
+    <string name="confirm_password_hint">אימות סיסמה</string>
+    <string name="register_button">הרשמה</string>
+    <string name="login_prompt">כבר יש לך חשבון? התחבר כאן</string>
+</resources>
